@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTDIPAOLO - Travel & Deals</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.png" alt="MT DiPaolo Logo">
+                <span>MTDIPAOLO</span>
+            </div>
+            
+            <!-- Hamburger Menu Button -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#digital-items">Digital Items</a></li>
+                    <li><a href="#affiliate-links">Affiliate Links</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search website..." id="searchInput">
+                    <button class="search-btn" onclick="performSearch()">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                    </button>
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Travel & Deals Explorer</h1>
+            <p>Discover amazing travel destinations and unbeatable deals for the everyday adventurer. Join me on this journey of exploration and savings!</p>
+            <div class="cta-buttons">
+                <a href="#digital-items" class="cta-button primary">Shop Now</a>
+                <a href="#contact" class="cta-button secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Items Section -->
+    <section id="digital-items" class="section">
+        <div class="container">
+            <h2>Shop My Favorites</h2>
+            
+            <!-- Tab Navigation -->
+            <div class="tab-navigation">
+                <button class="tab-button active" data-tab="etsy">Etsy Travel Planners</button>
+                <button class="tab-button" data-tab="mavely">Mavely Travel Essentials</button>
+            </div>
+            
+            <div class="digital-items">
+                <!-- Etsy Tab Content -->
+                <div class="tab-content active" id="etsy-tab">
+                    <div class="category-section">
+                        <div class="item-grid">
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/1.jpeg" alt="Travel Planner Journal" />
+                                 </div>
+                                 <h4>Travel Planner Journal</h4>
+                                 <p>Printable PDF travel planner journal to organize your adventures</p>
+                                 <a href="https://www.etsy.com/listing/4355739446/travel-planner-journal-printable-pdf?ref=shop_home_active_1&dd=1&logging_key=34f9dfb340237872a98ef2f52e8439991ed630e2%3A4355739446" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/2.jpeg" alt="Travel Planner Spreadsheet" />
+                                 </div>
+                                 <h4>Travel Planner Spreadsheet</h4>
+                                 <p>8-tab trip planning spreadsheet for comprehensive travel organization</p>
+                                 <a href="https://www.etsy.com/listing/4355600626/travel-planner-spreadsheet-8-tab-trip?ref=shop_home_active_2&dd=1&logging_key=95fd4c305a0e28b93e8eee635e2075e7cde5cdb8%3A4355600626" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/3.avif" alt="Ultimate Travel Planner Pack" />
+                                 </div>
+                                 <h4>Ultimate Travel Planner Pack</h4>
+                                 <p>Daily travel planner pack with everything you need for trip planning</p>
+                                 <a href="https://www.etsy.com/listing/4354498399/ultimate-travel-planner-pack-daily?ref=shop_home_active_3&dd=1&logging_key=1171899ada47e027a742b29a78ae038775eeb84f%3A4354498399" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/4.avif" alt="Digital Travel Planner Template" />
+                                 </div>
+                                 <h4>Digital Travel Planner Template</h4>
+                                 <p>Excel template for digital travel planning and organization</p>
+                                 <a href="https://www.etsy.com/listing/4348592892/digital-travel-planner-template-excel?ref=shop_home_active_4&dd=1&logging_key=cfc87027a41d9441c41d8c6c0422387427d5ed0f%3A4348592892" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/5.avif" alt="Travel Savings Goal Planner" />
+                                 </div>
+                                 <h4>Travel Savings Goal Planner</h4>
+                                 <p>Excel and PDF planner to help you save for your dream trips</p>
+                                 <a href="https://www.etsy.com/listing/4347991405/travel-savings-goal-planner-excel-pdf?ref=shop_home_active_5&dd=1&logging_key=c27dfb452f31daca56f1dde5e06f6fd156e4bc82%3A4347991405" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                        </div>
+                        <div class="section-cta">
+                            <a href="https://www.etsy.com/shop/mtdipaolo" class="main-cta-button">Visit My Etsy Shop</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mavely Tab Content -->
+                <div class="tab-content" id="mavely-tab">
+                    <div class="category-section">
+                        <div class="item-grid">
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/6.jpg" alt="Packing Cubes" />
+                                 </div>
+                                 <h4>Packing Cubes</h4>
+                                 <p>Organize your luggage efficiently with these space-saving packing cubes</p>
+                                 <a href="https://mave.ly/mtdipaolo/post/packing-cubes" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/7.jpg" alt="Luggage Scale" />
+                                 </div>
+                                 <h4>Luggage Scale</h4>
+                                 <p>Avoid overweight fees with this portable digital luggage scale</p>
+                                 <a href="https://mave.ly/mtdipaolo/post/luggage-scale" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/8.jpg" alt="Neck Pillow & Eye Mask Set" />
+                                 </div>
+                                 <h4>Neck Pillow & Eye Mask Set</h4>
+                                 <p>Travel comfortably with this premium neck pillow and eye mask combo</p>
+                                 <a href="https://mave.ly/mtdipaolo/post/neck-pillow-eye-mask-set" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/9.jpg" alt="Travel Size Toiletry Set" />
+                                 </div>
+                                 <h4>Travel Size Toiletry Set</h4>
+                                 <p>TSA-approved travel containers for all your toiletry needs</p>
+                                 <a href="https://mave.ly/mtdipaolo/post/travel-size-toiletry-set" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                            <div class="item-card">
+                                 <div class="item-image">
+                                     <img src="images/10.jpg" alt="Portable Chargers" />
+                                 </div>
+                                 <h4>Portable Chargers</h4>
+                                 <p>Keep your devices powered up during long travel days</p>
+                                 <a href="https://mave.ly/mtdipaolo/post/portable-chargers" class="item-link" target="_blank">Buy Now</a>
+                             </div>
+                        </div>
+                        <div class="section-cta">
+                            <a href="https://mave.ly/mtdipaolo" class="main-cta-button">Visit My Mavely Shop</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affiliate Partnership Section -->
+    <section id="affiliate-links" class="section">
+        <div class="container">
+            <div class="affiliate-container">
+                <h3 class="affiliate-title">Affiliate Partnership</h3>
+                <p class="affiliate-description">
+                    This site is affiliated with Online At The Lake, a trusted source for amazing deals and discounts. 
+                    We may earn a commission from qualifying purchases at no extra cost to you.
+                </p>
+                <a href="https://onlineatthelake.com/" target="_blank" class="affiliate-cta">
+                    Visit Online At The Lake
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Travel Blog Section -->
+    <section class="featured-blog">
+        <div class="container">
+            <div class="blog-content">
+                <div class="blog-text">
+                    <h2>Featured Travel Resource</h2>
+                    <h3>Roam Sweet Roam</h3>
+                    <p class="blog-subtitle">Breaking Families Out of Their Vacation Rut</p>
+                    <p class="blog-description">
+                        It's all about helping families break out of their vacation rut! The site introduces something called the Vacation Affordability Formula™, designed for working parents who usually spend around $2,500 on the same trip every year—like visiting a family cabin or a familiar campground.
+                    </p>
+                    <p class="blog-description">
+                        The idea is that many families could afford more exciting or varied vacations, but they're held back by fear of overspending or hidden costs. Instead of guessing or stressing, this formula walks you through a 10-day plan to uncover your real budget, compare new destinations, and book with confidence.
+                    </p>
+                    <div class="blog-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon budget-icon"></div>
+                            <span>10-day budget planning</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon formula-icon"></div>
+                            <span>Vacation Affordability Formula™</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon family-icon"></div>
+                            <span>Family vacation planning</span>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon confidence-icon"></div>
+                            <span>Book with confidence</span>
+                        </div>
+                    </div>
+                    <a href="https://roamsweetroam.com/" target="_blank" class="blog-cta">Visit Roam Sweet Roam</a>
+                </div>
+                <div class="blog-image">
+                    <div class="blog-card">
+                        <div class="card-header">
+                            <h4>Your Vacation Planning Journey</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="adventure-item">
+                                <span class="adventure-location">Step 1: Discover Your Budget</span>
+                                <span class="adventure-desc">Uncover your real vacation spending power with our proven formula</span>
+                            </div>
+                            <div class="adventure-item">
+                                <span class="adventure-location">Step 2: Compare Destinations</span>
+                                <span class="adventure-desc">Smart tools to evaluate costs and find hidden gems within your budget</span>
+                            </div>
+                            <div class="adventure-item">
+                                <span class="adventure-location">Step 3: Plan with Confidence</span>
+                                <span class="adventure-desc">10-day roadmap to book your dream vacation without financial stress</span>
+                            </div>
+                            <div class="adventure-item">
+                                <span class="adventure-location">Step 4: Break the Rut</span>
+                                <span class="adventure-desc">Transform your family's vacation experience with new adventures</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Tips Section -->
+    <section id="travel-tips" class="section">
+        <div class="travel-tips-content">
+            <div class="tips-text">
+                <div class="travel-tips-header">
+                    <h2>Travel Tips</h2>
+                    <p class="tips-subtitle">Transform your adventures with expert-curated travel strategies and insider secrets</p>
+                </div>
+                <div class="tips-category">
+                    <div class="tips-grid">
+                            <div class="tip-item">
+                                <div class="tip-icon route-tip"></div>
+                                <h3>Plan Your Route</h3>
+                                <p>Find scenic paths and must-see stops, making the journey just as exciting as the destination</p>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-icon car-check-tip"></div>
+                                <h3>Check Your Car</h3>
+                                <p>Ensure your vehicle is road-ready with proper maintenance and emergency preparedness</p>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-icon pack-tip"></div>
+                                <h3>Pack Essentials</h3>
+                                <p>Smart packing strategies to keep things efficient and comfortable for the entire journey</p>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-icon breaks-tip"></div>
+                                <h3>Take Breaks</h3>
+                                <p>Regular stops to rest, recharge, and enjoy the scenic beauty along your route</p>
+                            </div>
+                            <div class="tip-item">
+                                <div class="tip-icon safety-tip"></div>
+                                <h3>Drive Safely</h3>
+                                <p>Follow safety guidelines and emergency protocols to ensure smooth, worry-free road trips</p>
+                            </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tips-media">
+                <video autoplay muted loop class="tips-video">
+                    <source src="images/Pastel Retro Road Trip Tips Instagram Story.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h2>Let's Connect!</h2>
+                    <p style="font-size: 1.2rem; margin-bottom: 2rem;">Follow my journey and stay updated on the latest travel tips and amazing deals!</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/mtdipaolo/?ref=_xav_ig_profile_page_web#" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://www.instagram.com/mtdipaolo/" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="mailto:mtdipaolollc@gmail.com" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                            </svg>
+                            <span>mtdipaolollc@gmail.com</span>
+                        </a>
+                    </div>
+                    <p style="margin-top: 2rem; opacity: 0.9;">Specializing in travel content and deals for the everyday person. Let's explore the world together!</p>
+                </div>
+                <div class="contact-media">
+                    <video autoplay muted loop class="contact-video">
+                        <source src="images/Green Photo Travel Instagram Post.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="images/logo.png" alt="MT DiPaolo Logo" height="40">
+                    <span>MTDIPAOLO</span>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#digital-items">Digital Items</a></li>
+                    <li><a href="#affiliate-links">Affiliate Links</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="footer-social-section">
+                    <a href="#ttps://www.facebook.com/mtdipaolo/?ref=_xav_ig_profile_page_web#" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/mtdipaolo/" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:mtdipaolollc@gmail.com" aria-label="Gmail">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MT DiPaolo. All rights reserved.</p>
+            <p class="made-by">Made by <a href="https://thefreewebsitewizards.com/" target="_blank" rel="noopener noreferrer">The Free Website Wizards</a></p>
+        </div>
+    </footer>
+
+    <script>
+        // Tab functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const targetTab = this.getAttribute('data-tab');
+                    
+                    // Remove active class from all buttons and contents
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    // Show corresponding tab content
+                    document.getElementById(targetTab + '-tab').classList.add('active');
+                });
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Search functionality
+        const searchInput = document.getElementById('searchInput');
+        const searchResults = document.getElementById('searchResults');
+        let searchData = [];
+
+        // Initialize search data
+        function initializeSearch() {
+            const sections = document.querySelectorAll('section, .hero, .item-card, .deal-card');
+            searchData = [];
+            
+            sections.forEach(section => {
+                const title = section.querySelector('h1, h2, h3, .item-title, .deal-title')?.textContent || '';
+                const content = section.textContent || '';
+                const id = section.id || section.closest('[id]')?.id || '';
+                
+                if (title || content) {
+                    searchData.push({
+                        title: title.trim(),
+                        content: content.trim(),
+                        element: section,
+                        id: id
+                    });
+                }
+            });
+        }
+
+        // Perform search
+        function performSearch() {
+            const query = searchInput.value.toLowerCase().trim();
+            
+            if (query.length < 2) {
+                searchResults.style.display = 'none';
+                return;
+            }
+            
+            const results = searchData.filter(item => 
+                item.title.toLowerCase().includes(query) || 
+                item.content.toLowerCase().includes(query)
+            ).slice(0, 5);
+            
+            displaySearchResults(results, query);
+        }
+
+        // Display search results
+        function displaySearchResults(results, query) {
+            if (results.length === 0) {
+                searchResults.innerHTML = '<div class="search-result-item"><div class="result-title">No results found</div></div>';
+                searchResults.style.display = 'block';
+                return;
+            }
+            
+            const resultsHTML = results.map(result => {
+                const snippet = getSnippet(result.content, query);
+                return `
+                    <div class="search-result-item" onclick="scrollToResult('${result.id}', this)">
+                        <div class="result-title">${result.title || 'Content'}</div>
+                        <div class="result-snippet">${snippet}</div>
+                    </div>
+                `;
+            }).join('');
+            
+            searchResults.innerHTML = resultsHTML;
+            searchResults.style.display = 'block';
+        }
+
+        // Get snippet with highlighted query
+        function getSnippet(content, query) {
+            const index = content.toLowerCase().indexOf(query.toLowerCase());
+            if (index === -1) return content.substring(0, 100) + '...';
+            
+            const start = Math.max(0, index - 50);
+            const end = Math.min(content.length, index + query.length + 50);
+            let snippet = content.substring(start, end);
+            
+            if (start > 0) snippet = '...' + snippet;
+            if (end < content.length) snippet = snippet + '...';
+            
+            return snippet.replace(new RegExp(query, 'gi'), `<strong>$&</strong>`);
+        }
+
+        // Scroll to search result
+        function scrollToResult(id, element) {
+            searchResults.style.display = 'none';
+            searchInput.value = '';
+            
+            if (id) {
+                const target = document.getElementById(id) || document.querySelector(`[id*="${id}"]`);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    return;
+                }
+            }
+            
+            // If no ID, try to find the element
+            const resultTitle = element.querySelector('.result-title').textContent;
+            const targetElement = Array.from(document.querySelectorAll('h1, h2, h3, .item-title, .deal-title'))
+                .find(el => el.textContent.includes(resultTitle));
+            
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Search input event listeners
+        searchInput.addEventListener('input', performSearch);
+        searchInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                performSearch();
+            }
+        });
+
+        // Hide search results when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.search-container')) {
+                searchResults.style.display = 'none';
+            }
+        });
+
+        // Initialize search when page loads
+        window.addEventListener('load', initializeSearch);
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.background = 'rgba(15, 15, 35, 0.98)';
+                nav.style.boxShadow = '0 2px 20px rgba(139, 92, 246, 0.3)';
+            } else {
+                nav.style.background = 'rgba(15, 15, 35, 0.95)';
+                nav.style.boxShadow = '0 2px 20px rgba(139, 92, 246, 0.3)';
+            }
+        });
+
+        // Mobile menu toggle functionality
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-links a');
+
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a nav link
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
